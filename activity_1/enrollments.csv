@@ -1,0 +1,4 @@
+enrollment_id,student_name,email,course,fee_paid,status
+101,Arun,arun@example.com,Python,12000,Active
+102,Meena,meena@example.com,Playwright,15000,Active
+103,Ravi,ravi@example.com,FastAPI,10000,Completed
