@@ -108,6 +108,17 @@ curl -X POST http://localhost:8002/inventory \
   -d '{"product_name":"Webcam","category":"Accessories","unit_price":2200,"quantity":10,"reorder_level":3}'
 ```
 
+## Run tests
+
+Install the test client dependency and run the scenario tests:
+
+```bash
+python -m pip install -r requirements-test.txt
+python -m unittest discover -s tests -v
+```
+
+The tests use temporary CSV files and leave the sample data unchanged.
+
 ## CSV design decisions
 
 - [Activity 1 CSV](activity_1/enrollments.csv) uses the required column order:
